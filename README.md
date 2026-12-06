@@ -14,7 +14,7 @@ DevOps Engineer with **3.5+ years** of experience in CI/CD, deployment automatio
 
 - Delivered **50+ production releases** across INT, UAT and PROD with a release-process defect rate under 1%
 
-I also build apps with the help of AI, and use them as hands-on practice for CI/CD, containers and cloud.
+I also build apps with the help of AI, and use them as hands-on practice for CI/CD, containers, Kubernetes and cloud.
 
 ## 🧰 Tech stack
 
