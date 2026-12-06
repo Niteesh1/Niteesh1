@@ -13,9 +13,6 @@
 DevOps Engineer with **3.5+ years** of experience in CI/CD, deployment automation and enterprise release delivery for a high-compliance financial services environment.
 
 - Delivered **50+ production releases** across INT, UAT and PROD with a release-process defect rate under 1%
-- Built and maintained **15+ Jenkins deployment jobs**, cutting per-release setup time by ~40%
-- Automated **10+ recurring release operations** with Shell/Batch scripting, reducing manual effort by ~30%
-- Monitored post-deployment health with **Prometheus and Grafana** to support rollback decisions
 
 I also build apps with the help of AI, and use them as hands-on practice for CI/CD, containers and cloud.
 
